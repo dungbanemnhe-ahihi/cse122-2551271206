@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  background-color: #f7f7f7;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+}
+
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+header {
+  padding: 14px;
+  background: #c8102e;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.dai-phu {
+  padding: 7px;
+  background: #fbe3e8;
+  color: #c8102e;
+  font-weight: 700;
+  text-align: center;
+}
+
+.noi-dung {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  min-height: 360px;
+  padding: 18px 22px 20px;
+}
+
+.cot-trai,
+.cot-phai {
+  min-width: 0;
+  position: relative;
+}
+
+.cot-trai {
+  padding-right: 20px;
+}
+
+.cot-phai {
+  padding-left: 20px;
+  padding-top: 100px;
+}
+
+.duong-ke {
+  width: 1px;
+  background: #c8102e;
+}
+
+.san-pham {
+  position: absolute;
+  top: 0;
+  right: 18px;
+  width: 105px;
+  height: 95px;
+  object-fit: cover;
+  border: 1px solid #d9d9d9;
+  background: #fff;
+}
+
+.muc {
+  margin-top: 112px;
+}
+
+.cot-trai .muc + .muc {
+  margin-top: 18px;
+}
+
+.cot-phai .muc {
+  margin-top: 0;
+}
+
+h2 {
+  margin: 0 0 8px;
+  color: #c8102e;
+  font-size: 16px;
+}
+
+.hop {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+  border: 2px solid #c8102e;
+  vertical-align: -1px;
+}
+
+p,
+li {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+p {
+  margin: 0;
+}
+
+ol,
+ul {
+  margin: 0;
+  padding-left: 21px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  .noi-dung {
+    grid-template-columns: 1fr;
+  }
+
+  .duong-ke {
+    width: 100%;
+    height: 1px;
+    margin: 18px 0;
+  }
+
+  .cot-trai {
+    padding-right: 0;
+  }
+
+  .cot-phai {
+    padding: 0;
+  }
+
+  .san-pham {
+    right: 0;
+  }
+}
