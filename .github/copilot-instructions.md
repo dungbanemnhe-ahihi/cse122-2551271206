@@ -6,6 +6,7 @@
 - For exercise 01, the submission structure is `ex01/index.html` and `ex01/css/style.css`.
 - For exercise 02, use `ex02/index.html` and `ex02/css/style.css`; place its required image in `ex02/images/`.
 - For exercise 03, use `ex03/index.html` and `ex03/css/style.css`; place its required image in `ex03/images/`.
+- For exercise 04, use `ex04/index.html` and `ex04/css/style.css`; place its required image in `ex04/images/`.
 - Use lowercase English names for files and directories; do not use Vietnamese names or transliterations.
 - Keep CSS in the exercise stylesheet and link it from the HTML with a relative path. Do not add images unless the exercise requires them.
 - There is no established dependency manager, build system, or test suite. Do not add a framework or toolchain unless requested or supported by repository evidence.
