@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 24px;
+  background-color: #FAF3E0;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  width: 900px;
+  max-width: 100%;
+}
+
+h1 {
+  margin: 0 0 22px;
+  color: #E65100;
+  font-size: 26px;
+  text-align: center;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: start;
+  gap: 24px;
+}
+
+.bat-image {
+  margin: 0;
+}
+
+.bat-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 8px;
+  color: #555;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+figcaption a {
+  color: inherit;
+}
+
+.dish-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dish-table th,
+.dish-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #E0D6C2;
+  text-align: left;
+}
+
+.dish-table thead {
+  background-color: #E65100;
+  color: #fff;
+}
+
+.dish-table thead th {
+  font-weight: 700;
+}
+
+.dish-table th:first-child,
+.dish-table td:first-child {
+  width: 60px;
+  text-align: center;
+}
+
+.dish-table tbody tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+.dish-table tbody tr:nth-child(even) {
+  background-color: #FDF8EF;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bat-image {
+    width: min(220px, 100%);
+    margin: 0 auto;
+  }
+}
